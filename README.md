@@ -1,3 +1,6 @@
+# ⚠️ WARNING
+This is unofficial sing-box. It`s community fork for BEAM client: https://acelate.com/beam
+
 # sing-box
 
 The universal proxy platform.
